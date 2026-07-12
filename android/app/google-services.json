@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "377717995232",
+    "project_id": "tinysteps-42b4f",
+    "storage_bucket": "tinysteps-42b4f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:377717995232:android:cc2a1c99a312af0d9a4285",
+        "android_client_info": {
+          "package_name": "com.example.tiny_steps"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQHUgOu_AeAhxQalrtuPxva4Ivu1Tdiwo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
