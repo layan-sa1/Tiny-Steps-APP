@@ -1,16 +1,54 @@
-# tiny_steps
+# 📚 Tiny Steps - Habit Building & Personal Growth App
 
-A new Flutter project.
+A Flutter mobile application that helps users build and track positive habits, supporting personal development and positive lifestyle changes for all ages.
 
-## Getting Started
+## ✨ Features
 
-This project is a starting point for a Flutter application.
+- **Habit Tracking** — Create and monitor daily habits
+- **Progress Visualization** — See your habit-building progress over time
+- **Customizable Goals** — Set personalized habit targets
+- **Reminders & Notifications** — Stay motivated with timely reminders
+- **Milestone Achievements** — Celebrate your progress with milestones
+- **Cross-Platform** — Available on iOS and Android
+- **Cloud Sync** — Firebase integration for seamless data synchronization
+- **User-Friendly Design** — Intuitive interface for all users
 
-A few resources to get you started if this is your first Flutter project:
+## 🛠️ Technologies Used
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- **Framework:** Flutter (Dart)
+- **Backend:** Firebase & Airtable
+- **Database:** Cloud Firestore
+- **State Management:** Flutter Providers/Bloc
+- **UI:** Flutter Material Design
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 📱 Project Structure
+
+- **lib/** — Main application code
+- **assets/** — Images, fonts, and resources
+- **.firebase/** — Firebase configuration
+- **test/** — Unit and widget tests
+- **pubspec.yaml** — Project dependencies
+
+## 🚀 Getting Started
+
+1. **Prerequisites:**
+   - Flutter SDK installed
+   - Firebase account setup
+
+2. **Installation:**
+```bash
+   flutter pub get
+   flutter run
+```
+
+## 🎓 Learning Outcomes
+
+- Mobile app development with Flutter
+- Firebase real-time database integration
+- Flutter UI design patterns
+- Cross-platform development
+- State management in Flutter
+
+## 👥 Team Project
+
+Developed as a Software Engineering course project.
